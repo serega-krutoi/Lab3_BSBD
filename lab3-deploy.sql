@@ -1,7 +1,3 @@
--- Lab 3 deployment for a separate, writable copy of the pre-Lab-3 DLM database.
--- Run as postgres with psql -X -v ON_ERROR_STOP=1 -d DATABASE -f lab3-deploy.sql.
--- Requires the schemas, tables and roles from Lab 1, plus the old documents
--- SELECT policy reader_active_docs_policy. Business rows are retained.
 \set ON_ERROR_STOP on
 BEGIN;
 DO $base_check$
